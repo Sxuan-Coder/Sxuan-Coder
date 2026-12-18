@@ -5,7 +5,7 @@
 ### Full-Stack Developer
 
 <p>
-  <img src="https://count.getloli.com/get/@Sxuan-Coder" alt="Profile Views" />
+  <img width=240px height=100px src="https://count.getloli.com/get/@Sxuan-Coder" alt="Profile Views" />
 </p>
 
 `Java` `Spring` `Python` `Go` `Vue` `Docker` `AI/LLM` `React`
@@ -21,7 +21,7 @@
 ## 联系我
 
 - 个人网站：**[sxuan.top](https://sxuan.top/)**
-- 邮箱：**sxuan@duck.com**
+- 双向邮箱：**powershangxuan@gmail.com**
 
 ## 技术栈
 
@@ -33,18 +33,6 @@
 
 - 全栈应用开发与 AI Native 集成
 - 开发者工具链与效率提升
-
----
-
-## Contribution Activity
-
-<div align="center">
-
-<a href="https://github.com/Sxuan-Coder">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sxuan-Coder&bg_color=ffffff&color=2d3436&line=6c5ce7&point=00b894&area=true&area_color=dfe6e9&hide_border=true&custom_title=GitHub%20Contribution%20Activity" alt="GitHub contribution activity graph" />
-</a>
-
-</div>
 
 ---
 
@@ -80,5 +68,4 @@
 <div align="center">
 
 > Code. Build. Ship. Repeat.
-
 </div>
