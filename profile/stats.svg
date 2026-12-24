@@ -8,8 +8,8 @@
         role="img"
         aria-labelledby="descId"
       >
-        <title id="titleId">Sxuan&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 1344, Total Commits  : 1172, Total PRs: 149, Contributed to (last year): 3</desc>
+        <title id="titleId">Sxuan&#39;s GitHub Stats, Rank: A</title>
+        <desc id="descId">Total Stars Earned: 1346, Total Commits  : 1173, Total PRs: 149, Contributed to (last year): 3</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 68.98313256957009;
+        stroke-dashoffset: 62.83160516414444;
       }
     }
   
